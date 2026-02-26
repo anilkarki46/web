@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Under Construction</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        height: 100vh;
+        width: 100%;
+        background-color: #f3f4f6;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        padding: 40px;
+      }
+
+      .top-box {
+        width: 90%;
+        height: 200px;
+        background-color: #202034;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+      }
+
+      .spinning-bg {
+        position: absolute;
+        width: 150%;
+        height: 150%;
+        background-color: #303043;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        animation: spin 8s linear infinite;
+      }
+
+      .top-box h2 {
+        position: relative;
+        z-index: 10;
+        color: white;
+        font-size: 32px;
+        font-weight: bold;
+        text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+      }
+
+      .middle {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .middle i {
+        font-size: 48px;
+        color: #1f2937;
+      }
+
+      .middle h2 {
+        font-size: 28px;
+        font-weight: bold;
+        color: #1f2937;
+      }
+
+      .btn {
+        background-color: #1f2937;
+        padding: 8px 16px;
+        border-radius: 6px;
+        font-size: 20px;
+        font-weight: 500;
+        text-decoration: none;
+        color: white;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background-color: #111827;
+      }
+
+      @keyframes spin {
+        from {
+          transform: translate(-50%, -50%) rotate(0deg);
+        }
+        to {
+          transform: translate(-50%, -50%) rotate(360deg);
+        }
+      }
+
+      .middle i {
+        animation: rotate 2s linear infinite;
+      }
+
+      @keyframes rotate {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top-box">
+      <div class="spinning-bg"></div>
+      <h2>Content Available Soon</h2>
+    </div>
+
+    <div class="middle">
+      <i class="ri-settings-4-line"></i>
+      <h2>Under Construction - Work in progress</h2>
+      <i class="ri-settings-4-line"></i>
+    </div>
+
+    <div>
+      <a href="mailto:mail.anilkarki007@gmail.com" class="btn">
+        <i class="ri-mail-fill"></i> Email
+      </a>
+    </div>
+  </body>
+</html>
